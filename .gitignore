@@ -1,0 +1,12 @@
+# Local caches and diagnostics
+.cache/
+*.log
+*.jsonl
+*.jsonl.1
+codex-cost-lens-last-hook.json
+
+# Dependencies and OS/editor noise
+node_modules/
+.DS_Store
+.idea/
+.vscode/

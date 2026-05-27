@@ -1,0 +1,22 @@
+{
+  "name": "codex-cost-lens",
+  "version": "0.1.0",
+  "description": "Shows an estimated Codex task cost, noisy-tool attribution, and token-aware optimization advice after each turn.",
+  "author": {
+    "name": "zhanghemama"
+  },
+  "interface": {
+    "displayName": "Codex Cost Lens",
+    "shortDescription": "See estimated cost and noisy tool calls after each Codex task.",
+    "longDescription": "Codex Cost Lens runs local PreToolUse, PostToolUse, and Stop hooks. It reads Codex transcript token_count events, estimates the task cost from cached OpenAI official pricing when available, records compact local tool attribution metadata, and surfaces practical optimization advice without storing full tool outputs.",
+    "developerName": "zhanghemama",
+    "category": "Productivity",
+    "capabilities": [
+      "Hooks",
+      "Local Analysis"
+    ],
+    "defaultPrompt": [
+      "Show my latest Codex task cost."
+    ]
+  }
+}
